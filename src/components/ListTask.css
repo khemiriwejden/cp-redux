@@ -1,0 +1,93 @@
+.list-task-container {
+  background: #f8f9fa;
+  padding: 25px;
+  border-radius: 10px;
+  border: 2px solid #e9ecef;
+}
+
+.filter-section {
+  margin-bottom: 30px;
+}
+
+.filter-section h2 {
+  color: #333;
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 10px 20px;
+  background: white;
+  border: 2px solid #dee2e6;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filter-btn:hover {
+  border-color: #667eea;
+  color: #667eea;
+}
+
+.filter-btn.active {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-color: #667eea;
+}
+
+.tasks-section h2 {
+  color: #333;
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+}
+
+.no-tasks {
+  text-align: center;
+  color: #999;
+  padding: 20px;
+  font-size: 1.1rem;
+  background: white;
+  border-radius: 6px;
+  border: 2px dashed #dee2e6;
+}
+
+.tasks-list {
+  margin-bottom: 20px;
+}
+
+.clear-completed-btn {
+  width: 100%;
+  padding: 12px;
+  background: #ef5350;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.clear-completed-btn:hover {
+  background: #e53935;
+  box-shadow: 0 4px 12px rgba(239, 83, 80, 0.3);
+}
+
+@media (max-width: 600px) {
+  .filter-buttons {
+    flex-direction: column;
+  }
+
+  .filter-btn {
+    width: 100%;
+  }
+}
